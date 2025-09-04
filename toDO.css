@@ -1,0 +1,152 @@
+.container{
+    width: 100%;
+     min-height: 100vh;
+  background: linear-gradient(70deg, #000000, #c7c4c3);     
+  padding: 10px;                                                                                                           
+}
+.toDo{
+    width: 100%;
+    max-width: 500px;
+    background:linear-gradient(200deg,rgb(255, 136, 0),rgb(223, 167, 55));
+    margin: 10px auto 20px;
+    padding: 40px  30px 70px;
+    border-radius: 200px  200px 0px 00px;
+    
+}
+ h2{
+
+     color: black;
+     display: flex;
+     align-items: center;
+     margin-bottom: 20px;
+     color: rgb(0, 0, 0);
+     justify-content: center;
+     
+    
+}
+.toDo h2 img{
+    width:30px;
+    margin-left: 10px;
+    
+}
+.search{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #4b4847;
+    border-radius: 5px;
+    padding-left: 20px;
+    margin-bottom: 25px;
+     
+}
+input{
+    flex:1;
+    border: none;
+    background-color: transparent;
+    outline: none;
+
+}
+#add{
+    border: none;
+    outline: none;
+    padding: 16px;
+    background-color: rgb(241, 231, 231);
+    font-size: 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    
+
+}
+#add:hover{
+    background-color: black;
+    color: aliceblue;
+}
+
+
+ #text{
+    display: grid;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 20px;
+   
+    list-style-type: none;
+
+    
+   
+ }
+
+
+ #cancle{
+    background-color: #979696;
+    color: wheat;
+    
+    border: none;
+    font-size: 10px;
+   padding: 5px;
+   border-radius: 20px;
+    
+ 
+
+     }
+     #cancle:hover{
+        cursor: grab;
+        background-color: transparent;
+     }
+#done{
+    background-color: #f8f8f8;
+    color: wheat;
+    
+    border: none;
+    font-size: 10px;
+   padding: 5px;
+    border: none;
+    border-radius: 20px;
+   
+    
+
+    
+}
+#done:hover{
+        cursor: grab;
+        background-color: transparent;
+     }
+.inputfild{
+ display: flex;
+ justify-content: space-between;
+  
+
+    
+
+   
+    
+   
+}
+.completed{
+ 
+ text-decoration: line-through;
+   
+}
+#clear-button{
+   display: flex;
+   gap: 10px;
+}
+#edit{
+    background-color: #f8f8f8;
+    color: wheat;
+    
+    border: none;
+    font-size: 10px;
+   padding: 5px;
+    border: none;
+    border-radius: 20px;
+}
+#edit:hover{
+        cursor: grab;
+        background-color: transparent;
+     }
+
+
+   
+
+ 
